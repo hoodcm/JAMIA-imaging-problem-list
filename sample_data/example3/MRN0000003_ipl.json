@@ -2,8 +2,7 @@
   "$schema": "http://example.com/schemas/imaging_problem_list.json",
   "patient": {
     "id": "MRN0000003",
-    "name": "Thomas Ward",
-    "dob": "1953-08-15"
+    "name": "Synthetic Patient 001"
   },
   "findings": [
     {

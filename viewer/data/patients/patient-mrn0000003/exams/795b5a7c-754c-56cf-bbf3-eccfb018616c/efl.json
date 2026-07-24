@@ -2,8 +2,7 @@
   "$schema": "https://github.com/openimagingdata/imaging-problem-list/schema/exam-problem-list-schema.json",
   "diagnosticReportId": "795b5a7c-754c-56cf-bbf3-eccfb018616c",
   "patientInfo": {
-    "patientIdentifier": "MRN0000003",
-    "patientDOB": "1953-08-15"
+    "patientIdentifier": "MRN0000003"
   },
   "examInfo": {
     "studyIdentifier": "CT_ABDOMEN_PELVIS_20230328",
